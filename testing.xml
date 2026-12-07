@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="EcoMart Automation Suite">
+
+  <test name="EcoMart Tests">
+    <classes>
+      <class name="Scripts.RegistrationTest"/>
+      <class name="Scripts.LoginTest"/>
+      <class name="Scripts.ProductListingTest"/>
+      <class name="Scripts.ProductCardTest"/>
+      <class name="Scripts.CheckoutTest"/>
+    </classes>
+  </test>
+
+</suite>
